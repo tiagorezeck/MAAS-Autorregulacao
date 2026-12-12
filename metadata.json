@@ -1,0 +1,8 @@
+{
+  "name": "Assessment COMET",
+  "description": "Plataforma profissional de avaliação comportamental e de competências de liderança, com instrumentos psicométricos estruturados, relatórios executivos e documentação metodológica.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
